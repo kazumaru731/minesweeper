@@ -1,0 +1,20 @@
+{
+    "asset": "6837ad64758c9c146984dc6164f5bfe2",
+    "fileName": "019b62e4-5c77-705a-9524-d8fab8db55dc.png",
+    "prompt": "Sprites for blocks with numbers indicating the count of surrounding bombs, used in a Minesweeper-style game.",
+    "negativePrompt": "",
+    "model": "5b5b2af1-6ea4-4266-b087-cc9f3bf4f450",
+    "modelName": "Flux.1 Dev",
+    "customSeed": -1,
+    "w3CTraceId": "c1d128c0c8097b29677e08e73829bf63",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

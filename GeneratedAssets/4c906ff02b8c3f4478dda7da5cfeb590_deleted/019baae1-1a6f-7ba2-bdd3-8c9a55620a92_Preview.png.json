@@ -1,0 +1,11 @@
+{
+    "asset": "4c906ff02b8c3f4478dda7da5cfeb590",
+    "fileName": "019baae1-1a6f-7ba2-bdd3-8c9a55620a92_Preview.png",
+    "prompt": "モンスターを作成してください。\nイメージは白と黒をベースにしたシンプルなデザイン",
+    "negativePrompt": "",
+    "model": "44ec3749-963a-44b1-aa54-dc19f6ed8ab2",
+    "modelName": "Unity Texture2D",
+    "customSeed": 673185014,
+    "w3CTraceId": "cb32e752d71c8a574ef6aadd0efd9663",
+    "refinementMode": "Generation"
+}

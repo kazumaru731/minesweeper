@@ -1,0 +1,1141 @@
+<color=cyan>===== BuyShopItem called: Apple =====</color>
+UnityEngine.Debug:Log (object)
+ShopUIManager:BuyShopItem (ShopItemData) (at Assets/Scripts/ShopUIManager.cs:704)
+ShopUIManager/<>c__DisplayClass20_0:<CreateShopItemButton>b__0 () (at Assets/Scripts/ShopUIManager.cs:356)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=cyan>PlayerCoins: 30, Item Price: 10</color>
+UnityEngine.Debug:Log (object)
+ShopUIManager:BuyShopItem (ShopItemData) (at Assets/Scripts/ShopUIManager.cs:705)
+ShopUIManager/<>c__DisplayClass20_0:<CreateShopItemButton>b__0 () (at Assets/Scripts/ShopUIManager.cs:356)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=yellow>PlayerInventory.Instance found, calling AddItem...</color>
+UnityEngine.Debug:Log (object)
+ShopUIManager:BuyShopItem (ShopItemData) (at Assets/Scripts/ShopUIManager.cs:712)
+ShopUIManager/<>c__DisplayClass20_0:<CreateShopItemButton>b__0 () (at Assets/Scripts/ShopUIManager.cs:356)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=green>Appleを入手しました（所持数: 1）</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:AddItem (ShopItemData) (at Assets/Scripts/PlayerInventory.cs:82)
+ShopUIManager:BuyShopItem (ShopItemData) (at Assets/Scripts/ShopUIManager.cs:713)
+ShopUIManager/<>c__DisplayClass20_0:<CreateShopItemButton>b__0 () (at Assets/Scripts/ShopUIManager.cs:356)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=yellow>AddItem returned: True</color>
+UnityEngine.Debug:Log (object)
+ShopUIManager:BuyShopItem (ShopItemData) (at Assets/Scripts/ShopUIManager.cs:714)
+ShopUIManager/<>c__DisplayClass20_0:<CreateShopItemButton>b__0 () (at Assets/Scripts/ShopUIManager.cs:356)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=green>Appleを購入しました（残りコイン: 20）</color>
+UnityEngine.Debug:Log (object)
+ShopUIManager:BuyShopItem (ShopItemData) (at Assets/Scripts/ShopUIManager.cs:720)
+ShopUIManager/<>c__DisplayClass20_0:<CreateShopItemButton>b__0 () (at Assets/Scripts/ShopUIManager.cs:356)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=green>現在のインベントリ内 Apple の数: 1</color>
+UnityEngine.Debug:Log (object)
+ShopUIManager:BuyShopItem (ShopItemData) (at Assets/Scripts/ShopUIManager.cs:724)
+ShopUIManager/<>c__DisplayClass20_0:<CreateShopItemButton>b__0 () (at Assets/Scripts/ShopUIManager.cs:356)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=cyan>ショップを閉じました</color>
+UnityEngine.Debug:Log (object)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:90)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=yellow>インベントリUIを更新します</color>
+UnityEngine.Debug:Log (object)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:95)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=cyan>===== RefreshInventoryDisplay() 開始 =====</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:632)
+InventoryUIManager:RefreshDisplay () (at Assets/Scripts/InventoryUIManager.cs:136)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:96)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=magenta>===== GetAllItems() 開始 =====</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:286)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:RefreshDisplay () (at Assets/Scripts/InventoryUIManager.cs:136)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:96)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=magenta>consumableItems count: 1</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:287)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:RefreshDisplay () (at Assets/Scripts/InventoryUIManager.cs:136)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:96)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=magenta>stackableItems count: 0</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:288)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:RefreshDisplay () (at Assets/Scripts/InventoryUIManager.cs:136)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:96)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=yellow>Consumable: Fruit, Count: 1</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:293)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:RefreshDisplay () (at Assets/Scripts/InventoryUIManager.cs:136)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:96)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=green>追加: Apple (count: 1)</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:301)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:RefreshDisplay () (at Assets/Scripts/InventoryUIManager.cs:136)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:96)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=cyan>GetAllItems: 1個のアイテムを返します</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:329)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:RefreshDisplay () (at Assets/Scripts/InventoryUIManager.cs:136)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:96)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=cyan>PlayerInventoryから取得したアイテム数: 1</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:650)
+InventoryUIManager:RefreshDisplay () (at Assets/Scripts/InventoryUIManager.cs:136)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:96)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=yellow>アイテム処理: Apple, isConsumable: True</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:657)
+InventoryUIManager:RefreshDisplay () (at Assets/Scripts/InventoryUIManager.cs:136)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:96)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=green>Hotbar[0]に配置: Apple x1</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:666)
+InventoryUIManager:RefreshDisplay () (at Assets/Scripts/InventoryUIManager.cs:136)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:96)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=green>===== Inventory display refreshed =====</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:693)
+InventoryUIManager:RefreshDisplay () (at Assets/Scripts/InventoryUIManager.cs:136)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:96)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=yellow>初回ショップ終了：地下1階へ進みます</color>
+UnityEngine.Debug:Log (object)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:104)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=green>===== CloseShopAndReloadScene() 開始 =====</color>
+UnityEngine.Debug:Log (object)
+DungeonProgressManager:CloseShopAndReloadScene () (at Assets/Scripts/DungeonProgressManager.cs:113)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:108)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=yellow>FadeOut called: duration=0.5</color>
+UnityEngine.Debug:Log (object)
+SceneTransitionEffect:FadeOut (single,System.Action) (at Assets/Scripts/SceneTransitionEffect.cs:71)
+DungeonProgressManager/<ReloadSceneSequence>d__16:MoveNext () (at Assets/Scripts/DungeonProgressManager.cs:122)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+DungeonProgressManager:CloseShopAndReloadScene () (at Assets/Scripts/DungeonProgressManager.cs:114)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:108)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=cyan>Fade start: 0 → 1</color>
+UnityEngine.Debug:Log (object)
+SceneTransitionEffect/<FadeCoroutine>d__10:MoveNext () (at Assets/Scripts/SceneTransitionEffect.cs:92)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+SceneTransitionEffect:FadeOut (single,System.Action) (at Assets/Scripts/SceneTransitionEffect.cs:72)
+DungeonProgressManager/<ReloadSceneSequence>d__16:MoveNext () (at Assets/Scripts/DungeonProgressManager.cs:122)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+DungeonProgressManager:CloseShopAndReloadScene () (at Assets/Scripts/DungeonProgressManager.cs:114)
+ShopUIManager:CloseShop () (at Assets/Scripts/ShopUIManager.cs:108)
+ShopUIManager:<CreateExitButton>b__24_0 () (at Assets/Scripts/ShopUIManager.cs:630)
+UnityEngine.EventSystems.EventSystem:Update () (at ./Library/PackageCache/com.unity.ugui@52e65280e89e/Runtime/UGUI/EventSystem/EventSystem.cs:514)
+
+<color=yellow>NumberVisibilityController: 初期化タイムアウト - 再試行中（ショップ表示中の可能性）</color>
+UnityEngine.Debug:LogWarning (object)
+NumberVisibilityController:Update () (at Assets/Scripts/NumberVisibilityController.cs:48)
+
+<color=yellow>FogOfWar: 初期化タイムアウト - プレイヤー待機中（ショップ表示中の可能性）</color>
+UnityEngine.Debug:LogWarning (object)
+FogOfWar:Update () (at Assets/Scripts/FogOfWar.cs:65)
+
+<color=green>Fade complete: alpha=1</color>
+UnityEngine.Debug:Log (object)
+SceneTransitionEffect/<FadeCoroutine>d__10:MoveNext () (at Assets/Scripts/SceneTransitionEffect.cs:106)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+<color=yellow>フェード完了、シーンリロード開始</color>
+UnityEngine.Debug:Log (object)
+DungeonProgressManager/<ReloadSceneSequence>d__16:MoveNext () (at Assets/Scripts/DungeonProgressManager.cs:127)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+ダンジョンシーンをロード（ステージ再生成）
+UnityEngine.Debug:Log (object)
+DungeonProgressManager:LoadDungeonScene () (at Assets/Scripts/DungeonProgressManager.cs:179)
+DungeonProgressManager/<ReloadSceneSequence>d__16:MoveNext () (at Assets/Scripts/DungeonProgressManager.cs:128)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+<color=red>PlayerStatusUI OnDestroy() called</color>
+UnityEngine.Debug:Log (object)
+PlayerStatusUI:OnDestroy () (at Assets/Scripts/PlayerStatusUI.cs:44)
+
+<color=red>PauseMenuManager OnDestroy() called</color>
+UnityEngine.Debug:Log (object)
+PauseMenuManager:OnDestroy () (at Assets/Scripts/PauseMenuManager.cs:39)
+
+<color=magenta>===== SCENE UNLOADED: GameScene =====</color>
+UnityEngine.Debug:Log (object)
+SceneLoadDebugger:OnSceneUnloaded (UnityEngine.SceneManagement.Scene) (at Assets/Scripts/SceneLoadDebugger.cs:67)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneUnloaded (UnityEngine.SceneManagement.Scene)
+
+<color=green>FlagManager initialized</color>
+UnityEngine.Debug:Log (object)
+FlagManager:Awake () (at Assets/Scripts/FlagManager.cs:21)
+
+<color=green>ObstacleGenerator initialized</color>
+UnityEngine.Debug:Log (object)
+ObstacleGenerator:Awake () (at Assets/Scripts/ObstacleGenerator.cs:50)
+
+<color=cyan>PlayerStatusUI Awake() called</color>
+UnityEngine.Debug:Log (object)
+PlayerStatusUI:Awake () (at Assets/Scripts/PlayerStatusUI.cs:27)
+
+<color=green>PlayerStatusUI Instance set</color>
+UnityEngine.Debug:Log (object)
+PlayerStatusUI:Awake () (at Assets/Scripts/PlayerStatusUI.cs:32)
+
+<color=green>TurnManager初期化完了</color>
+UnityEngine.Debug:Log (object)
+TurnManager:Awake () (at Assets/Scripts/TurnManager.cs:28)
+
+<color=cyan>PauseMenuManager Awake() called</color>
+UnityEngine.Debug:Log (object)
+PauseMenuManager:Awake () (at Assets/Scripts/PauseMenuManager.cs:22)
+
+<color=green>PauseMenuManager Instance set</color>
+UnityEngine.Debug:Log (object)
+PauseMenuManager:Awake () (at Assets/Scripts/PauseMenuManager.cs:27)
+
+<color=magenta>===== SCENE LOADED: GameScene (mode: Single) =====</color>
+UnityEngine.Debug:Log (object)
+SceneLoadDebugger:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/SceneLoadDebugger.cs:25)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=magenta>Active objects in scene:</color>
+UnityEngine.Debug:Log (object)
+SceneLoadDebugger:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/SceneLoadDebugger.cs:26)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=yellow>  - TransitionCanvas (active: True)</color>
+UnityEngine.Debug:Log (object)
+SceneLoadDebugger:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/SceneLoadDebugger.cs:37)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=yellow>  - PlayerStatusUI  (active: True)</color>
+UnityEngine.Debug:Log (object)
+SceneLoadDebugger:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/SceneLoadDebugger.cs:37)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=yellow>  - PauseMenuManager  (active: True)</color>
+UnityEngine.Debug:Log (object)
+SceneLoadDebugger:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/SceneLoadDebugger.cs:37)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=yellow>  - Canvas (active: True)</color>
+UnityEngine.Debug:Log (object)
+SceneLoadDebugger:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/SceneLoadDebugger.cs:37)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=magenta>Total UI-related objects found: 4</color>
+UnityEngine.Debug:Log (object)
+SceneLoadDebugger:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/SceneLoadDebugger.cs:42)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=green>PauseMenuManager.Instance exists: PauseMenuManager </color>
+UnityEngine.Debug:Log (object)
+SceneLoadDebugger:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/SceneLoadDebugger.cs:47)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=green>PlayerStatusUI.Instance exists: PlayerStatusUI </color>
+UnityEngine.Debug:Log (object)
+SceneLoadDebugger:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/SceneLoadDebugger.cs:57)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=yellow>InventoryUIを再作成します</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/InventoryUIManager.cs:61)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=green>Inventory UI created</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:CreateInventoryUI () (at Assets/Scripts/InventoryUIManager.cs:184)
+InventoryUIManager:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/InventoryUIManager.cs:62)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=cyan>シーンロード後、インベントリを更新します</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/InventoryUIManager.cs:68)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=cyan>===== RefreshInventoryDisplay() 開始 =====</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:632)
+InventoryUIManager:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/InventoryUIManager.cs:69)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=magenta>===== GetAllItems() 開始 =====</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:286)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/InventoryUIManager.cs:69)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=magenta>consumableItems count: 1</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:287)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/InventoryUIManager.cs:69)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=magenta>stackableItems count: 0</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:288)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/InventoryUIManager.cs:69)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=yellow>Consumable: Fruit, Count: 1</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:293)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/InventoryUIManager.cs:69)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=green>追加: Apple (count: 1)</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:301)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/InventoryUIManager.cs:69)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=cyan>GetAllItems: 1個のアイテムを返します</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:329)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/InventoryUIManager.cs:69)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=cyan>PlayerInventoryから取得したアイテム数: 1</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:650)
+InventoryUIManager:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/InventoryUIManager.cs:69)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=yellow>アイテム処理: Apple, isConsumable: True</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:657)
+InventoryUIManager:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/InventoryUIManager.cs:69)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=green>Hotbar[0]に配置: Apple x1</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:666)
+InventoryUIManager:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/InventoryUIManager.cs:69)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=green>===== Inventory display refreshed =====</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:693)
+InventoryUIManager:OnSceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode) (at Assets/Scripts/InventoryUIManager.cs:69)
+UnityEngine.SceneManagement.SceneManager:Internal_SceneLoaded (UnityEngine.SceneManagement.Scene,UnityEngine.SceneManagement.LoadSceneMode)
+
+<color=yellow>MazeGenerator.Start() - GameManagerからの呼び出しを待機中</color>
+UnityEngine.Debug:Log (object)
+MazeGenerator:Start () (at Assets/Scripts/MazeGenerator.cs:35)
+
+NumberVisibilityController: Start() - 初期化を保留
+UnityEngine.Debug:Log (object)
+NumberVisibilityController:Start () (at Assets/Scripts/NumberVisibilityController.cs:21)
+
+<color=green>MinimapSystem (Enhanced) initialized</color>
+UnityEngine.Debug:Log (object)
+MinimapSystem:Awake () (at Assets/Scripts/MinimapSystem.cs:62)
+UnityEngine.GameObject:AddComponent<MinimapSystem> ()
+MinimapInitializer:Start () (at Assets/Scripts/MinimapInitializer.cs:14)
+
+<color=green>MinimapSystem auto-created</color>
+UnityEngine.Debug:Log (object)
+MinimapInitializer:Start () (at Assets/Scripts/MinimapInitializer.cs:15)
+
+<color=green>DamageFlashEffect initialized</color>
+UnityEngine.Debug:Log (object)
+DamageFlashEffect:CreateFlashUI () (at Assets/Scripts/DamageFlashEffect.cs:57)
+DamageFlashEffect:Start () (at Assets/Scripts/DamageFlashEffect.cs:30)
+
+<color=green>===== GameManager.Start() 開始 =====</color>
+UnityEngine.Debug:Log (object)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:17)
+
+<color=green>EventSystem既存: EventSystem</color>
+UnityEngine.Debug:Log (object)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:70)
+
+<color=cyan>===== カメラとUIの確認と修正 =====</color>
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:123)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:74)
+
+Canvas総数: 3
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:127)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:74)
+
+  Canvas検出: DamageFlashCanvas, アクティブ: True
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:139)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:74)
+
+  Canvas検出: TransitionCanvas, アクティブ: True
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:139)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:74)
+
+  Canvas検出: Canvas, アクティブ: True
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:139)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:74)
+
+カメラ総数: 1
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:144)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:74)
+
+  カメラ検出: Main Camera, 有効: True, アクティブ: True
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:152)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:74)
+
+    <color=green>GameSceneカメラ: Main Camera</color>
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:160)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:74)
+
+<color=green>GameSceneカメラを有効化: Main Camera</color>
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:181)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:74)
+
+<color=cyan>===================</color>
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:201)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:74)
+
+<color=cyan>===== ShowInitialShop() 開始 =====</color>
+UnityEngine.Debug:Log (object)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:82)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=cyan>Time.timeScale BEFORE shop: 1</color>
+UnityEngine.Debug:Log (object)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:83)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=cyan>mazeGenerator: True</color>
+UnityEngine.Debug:Log (object)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:84)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=cyan>DungeonProgressManager.currentFloor: -1</color>
+UnityEngine.Debug:Log (object)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:102)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=cyan>地上階ではないため、通常のゲームを開始します</color>
+UnityEngine.Debug:Log (object)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:111)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=yellow>===== StartNewLevel() 開始 (currentLevel: 1) =====</color>
+UnityEngine.Debug:Log (object)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:235)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=cyan>1. GenerateMaze()</color>
+UnityEngine.Debug:Log (object)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:245)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=cyan>2. PlacePlayerRandomly()</color>
+UnityEngine.Debug:Log (object)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:248)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=cyan>プレイヤー配置後、カメラを探しています...</color>
+UnityEngine.Debug:Log (object)
+MazeGenerator:PlacePlayerRandomly () (at Assets/Scripts/MazeGenerator.cs:159)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:249)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=green>カメラにプレイヤーを設定: Main Camera</color>
+UnityEngine.Debug:Log (object)
+MazeGenerator:PlacePlayerRandomly () (at Assets/Scripts/MazeGenerator.cs:169)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:249)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+プレイヤーを配置: (6, 9)
+UnityEngine.Debug:Log (object)
+MazeGenerator:PlacePlayerRandomly () (at Assets/Scripts/MazeGenerator.cs:187)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:249)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=cyan>3. PlaceBombs()</color>
+UnityEngine.Debug:Log (object)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:251)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+12個のボムを配置しました（プレイヤー周辺を除外）
+UnityEngine.Debug:Log (object)
+MazeGenerator:PlaceBombs (int) (at Assets/Scripts/MazeGenerator.cs:137)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:252)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=cyan>4. CreateBoundaryWalls()</color>
+UnityEngine.Debug:Log (object)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:254)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=cyan>5. GenerateFloor()</color>
+UnityEngine.Debug:Log (object)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:257)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=cyan>6. RenderMaze()</color>
+UnityEngine.Debug:Log (object)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:260)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=cyan>7. PlaceGoal()</color>
+UnityEngine.Debug:Log (object)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:263)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+ゴールを配置: (10, 3), プレイヤーからの距離: 10マス
+UnityEngine.Debug:Log (object)
+MazeGenerator:PlaceGoal () (at Assets/Scripts/MazeGenerator.cs:231)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:264)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=cyan>8. PlaceMonsters()</color>
+UnityEngine.Debug:Log (object)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:266)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+モンスターを配置: (10, 0)
+UnityEngine.Debug:Log (object)
+MazeGenerator:PlaceMonsters () (at Assets/Scripts/MazeGenerator.cs:318)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:267)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+モンスターを配置: (2, 8)
+UnityEngine.Debug:Log (object)
+MazeGenerator:PlaceMonsters () (at Assets/Scripts/MazeGenerator.cs:318)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:267)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+モンスターを配置: (2, 4)
+UnityEngine.Debug:Log (object)
+MazeGenerator:PlaceMonsters () (at Assets/Scripts/MazeGenerator.cs:318)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:267)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+モンスターを配置: (11, 10)
+UnityEngine.Debug:Log (object)
+MazeGenerator:PlaceMonsters () (at Assets/Scripts/MazeGenerator.cs:318)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:267)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+モンスターを配置: (11, 0)
+UnityEngine.Debug:Log (object)
+MazeGenerator:PlaceMonsters () (at Assets/Scripts/MazeGenerator.cs:318)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:267)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+モンスターを配置: (8, 2)
+UnityEngine.Debug:Log (object)
+MazeGenerator:PlaceMonsters () (at Assets/Scripts/MazeGenerator.cs:318)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:267)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+モンスターを配置: (7, 5)
+UnityEngine.Debug:Log (object)
+MazeGenerator:PlaceMonsters () (at Assets/Scripts/MazeGenerator.cs:318)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:267)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+モンスターを配置: (6, 4)
+UnityEngine.Debug:Log (object)
+MazeGenerator:PlaceMonsters () (at Assets/Scripts/MazeGenerator.cs:318)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:267)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+合計 8 体のモンスターを配置しました
+UnityEngine.Debug:Log (object)
+MazeGenerator:PlaceMonsters () (at Assets/Scripts/MazeGenerator.cs:322)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:267)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=cyan>9. GenerateObstacles()</color>
+UnityEngine.Debug:Log (object)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:269)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=green>レベル 1 開始完了: 幅 12, 高さ 12, 爆弾数 12</color>
+UnityEngine.Debug:Log (object)
+GameManager:StartNewLevel () (at Assets/Scripts/GameManager.cs:281)
+GameManager:ShowInitialShop () (at Assets/Scripts/GameManager.cs:112)
+GameManager:Start () (at Assets/Scripts/GameManager.cs:77)
+
+<color=cyan>===== CameraFollow.Start() called =====</color>
+UnityEngine.Debug:Log (object)
+CameraFollow:Start () (at Assets/Scripts/CameraFollow.cs:22)
+
+<color=green>CameraFollow: player found = playerPrefab(Clone)</color>
+UnityEngine.Debug:Log (object)
+CameraFollow:Start () (at Assets/Scripts/CameraFollow.cs:28)
+
+<color=green>Flag prefab created</color>
+UnityEngine.Debug:Log (object)
+FlagManager:CreateFlagPrefab () (at Assets/Scripts/FlagManager.cs:90)
+FlagManager:Start () (at Assets/Scripts/FlagManager.cs:31)
+
+<color=yellow>ObstacleGenerator.Start() - GameManagerからの呼び出しを待機中</color>
+UnityEngine.Debug:Log (object)
+ObstacleGenerator:Start () (at Assets/Scripts/ObstacleGenerator.cs:68)
+
+<color=cyan>PlayerStatusUI Start() called</color>
+UnityEngine.Debug:Log (object)
+PlayerStatusUI:Start () (at Assets/Scripts/PlayerStatusUI.cs:53)
+
+<color=yellow>CreateStatusUI() called</color>
+UnityEngine.Debug:Log (object)
+PlayerStatusUI:CreateStatusUI () (at Assets/Scripts/PlayerStatusUI.cs:93)
+PlayerStatusUI:Start () (at Assets/Scripts/PlayerStatusUI.cs:55)
+
+<color=cyan>Player HP bar created - Sprite: True, Type: Filled</color>
+UnityEngine.Debug:Log (object)
+PlayerStatusUI:CreateHPBar (UnityEngine.GameObject) (at Assets/Scripts/PlayerStatusUI.cs:167)
+PlayerStatusUI:CreateStatusUI () (at Assets/Scripts/PlayerStatusUI.cs:108)
+PlayerStatusUI:Start () (at Assets/Scripts/PlayerStatusUI.cs:55)
+
+<color=green>PlayerStatusUI initialized successfully</color>
+UnityEngine.Debug:Log (object)
+PlayerStatusUI:CreateStatusUI () (at Assets/Scripts/PlayerStatusUI.cs:111)
+PlayerStatusUI:Start () (at Assets/Scripts/PlayerStatusUI.cs:55)
+
+<color=green>PlayerStats found successfully</color>
+UnityEngine.Debug:Log (object)
+PlayerStatusUI:Start () (at Assets/Scripts/PlayerStatusUI.cs:64)
+
+<color=cyan>--- Player Turn Start ---</color>
+UnityEngine.Debug:Log (object)
+TurnManager:StartPlayerTurn () (at Assets/Scripts/TurnManager.cs:60)
+TurnManager:Start () (at Assets/Scripts/TurnManager.cs:38)
+
+<color=cyan>PauseMenuManager Start() called</color>
+UnityEngine.Debug:Log (object)
+PauseMenuManager:Start () (at Assets/Scripts/PauseMenuManager.cs:48)
+
+<color=green>EventSystem already exists</color>
+UnityEngine.Debug:Log (object)
+PauseMenuManager:EnsureEventSystem () (at Assets/Scripts/PauseMenuManager.cs:66)
+PauseMenuManager:Start () (at Assets/Scripts/PauseMenuManager.cs:49)
+
+<color=yellow>CreatePauseUI() called</color>
+UnityEngine.Debug:Log (object)
+PauseMenuManager:CreatePauseUI () (at Assets/Scripts/PauseMenuManager.cs:87)
+PauseMenuManager:Start () (at Assets/Scripts/PauseMenuManager.cs:50)
+
+<color=green>PauseMenuManager initialized successfully</color>
+UnityEngine.Debug:Log (object)
+PauseMenuManager:CreatePauseUI () (at Assets/Scripts/PauseMenuManager.cs:108)
+PauseMenuManager:Start () (at Assets/Scripts/PauseMenuManager.cs:50)
+
+ResultManager: リザルトパネルを生成しました
+UnityEngine.Debug:Log (object)
+ResultManager:CreateResultPanel () (at Assets/Scripts/ResultManager.cs:80)
+ResultManager:Start () (at Assets/Scripts/ResultManager.cs:28)
+
+FloorDisplayUI: UI要素を自動生成しました
+UnityEngine.Debug:Log (object)
+FloorDisplayUI:CreateFloorUI () (at Assets/Scripts/FloorDisplayUI.cs:92)
+FloorDisplayUI:Start () (at Assets/Scripts/FloorDisplayUI.cs:28)
+
+FogOfWar: Start() - 初期化を保留
+UnityEngine.Debug:Log (object)
+FogOfWar:Start () (at Assets/Scripts/FogOfWar.cs:37)
+
+<color=yellow>Goal cached at (10, 3)</color>
+UnityEngine.Debug:Log (object)
+MinimapSystem:CacheGoalPosition () (at Assets/Scripts/MinimapSystem.cs:141)
+MinimapSystem:Start () (at Assets/Scripts/MinimapSystem.cs:88)
+
+<color=cyan>Minimap created: 200x200</color>
+UnityEngine.Debug:Log (object)
+MinimapSystem:CreateMinimapUI () (at Assets/Scripts/MinimapSystem.cs:200)
+MinimapSystem:Start () (at Assets/Scripts/MinimapSystem.cs:89)
+
+<color=green>PlayerController initialized: position=(6, 9)</color>
+UnityEngine.Debug:Log (object)
+PlayerController:Start () (at Assets/Scripts/PlayerController.cs:40)
+
+<color=cyan>SetAlpha: 1</color>
+UnityEngine.Debug:Log (object)
+SceneTransitionEffect:SetAlpha (single) (at Assets/Scripts/SceneTransitionEffect.cs:118)
+PlayerController:Start () (at Assets/Scripts/PlayerController.cs:44)
+
+<color=yellow>FadeIn called: duration=0.5</color>
+UnityEngine.Debug:Log (object)
+SceneTransitionEffect:FadeIn (single,System.Action) (at Assets/Scripts/SceneTransitionEffect.cs:77)
+PlayerController:Start () (at Assets/Scripts/PlayerController.cs:45)
+
+<color=cyan>Fade start: 1 → 0</color>
+UnityEngine.Debug:Log (object)
+SceneTransitionEffect/<FadeCoroutine>d__10:MoveNext () (at Assets/Scripts/SceneTransitionEffect.cs:92)
+UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+SceneTransitionEffect:FadeIn (single,System.Action) (at Assets/Scripts/SceneTransitionEffect.cs:78)
+PlayerController:Start () (at Assets/Scripts/PlayerController.cs:45)
+
+<color=cyan>PlayerDig: AnimController found on playerPrefab(Clone)</color>
+UnityEngine.Debug:Log (object)
+PlayerDig:Start () (at Assets/Scripts/PlayerDig.cs:43)
+
+<color=cyan>===== WalkingAnimation Start on playerPrefab(Clone) =====</color>
+UnityEngine.Debug:Log (object)
+WalkingAnimation:Start () (at Assets/Scripts/WalkingAnimation.cs:20)
+
+<color=yellow>[ItemManager.Start] ladderCount = 5</color>
+UnityEngine.Debug:Log (object)
+ItemManager:Start () (at Assets/Scripts/ItemManager.cs:45)
+
+Torch Prefab not assigned, will create dynamically
+UnityEngine.Debug:LogWarning (object)
+ItemManager:Start () (at Assets/Scripts/ItemManager.cs:60)
+
+Ladder Prefab not assigned, will create dynamically
+UnityEngine.Debug:LogWarning (object)
+ItemManager:Start () (at Assets/Scripts/ItemManager.cs:64)
+
+<color=cyan>ItemManager initialized: Torches=50, Ladders=5</color>
+UnityEngine.Debug:Log (object)
+ItemManager:Start () (at Assets/Scripts/ItemManager.cs:67)
+
+Monster registered: MonsterPrefab(Clone), Total: 1
+UnityEngine.Debug:Log (object)
+TurnManager:RegisterMonster (Monster) (at Assets/Scripts/TurnManager.cs:46)
+Monster:Start () (at Assets/Scripts/Monster.cs:60)
+
+<color=yellow>Monster initialized at (10, 0)</color>
+UnityEngine.Debug:Log (object)
+Monster:Start () (at Assets/Scripts/Monster.cs:63)
+
+<color=cyan>===== WalkingAnimation Start on MonsterPrefab(Clone) =====</color>
+UnityEngine.Debug:Log (object)
+WalkingAnimation:Start () (at Assets/Scripts/WalkingAnimation.cs:20)
+
+Monster registered: MonsterPrefab(Clone), Total: 2
+UnityEngine.Debug:Log (object)
+TurnManager:RegisterMonster (Monster) (at Assets/Scripts/TurnManager.cs:46)
+Monster:Start () (at Assets/Scripts/Monster.cs:60)
+
+<color=yellow>Monster initialized at (2, 8)</color>
+UnityEngine.Debug:Log (object)
+Monster:Start () (at Assets/Scripts/Monster.cs:63)
+
+Monster registered: MonsterPrefab(Clone), Total: 3
+UnityEngine.Debug:Log (object)
+TurnManager:RegisterMonster (Monster) (at Assets/Scripts/TurnManager.cs:46)
+Monster:Start () (at Assets/Scripts/Monster.cs:60)
+
+<color=yellow>Monster initialized at (2, 4)</color>
+UnityEngine.Debug:Log (object)
+Monster:Start () (at Assets/Scripts/Monster.cs:63)
+
+Monster registered: MonsterPrefab(Clone), Total: 4
+UnityEngine.Debug:Log (object)
+TurnManager:RegisterMonster (Monster) (at Assets/Scripts/TurnManager.cs:46)
+Monster:Start () (at Assets/Scripts/Monster.cs:60)
+
+<color=yellow>Monster initialized at (11, 10)</color>
+UnityEngine.Debug:Log (object)
+Monster:Start () (at Assets/Scripts/Monster.cs:63)
+
+Monster registered: MonsterPrefab(Clone), Total: 5
+UnityEngine.Debug:Log (object)
+TurnManager:RegisterMonster (Monster) (at Assets/Scripts/TurnManager.cs:46)
+Monster:Start () (at Assets/Scripts/Monster.cs:60)
+
+<color=yellow>Monster initialized at (11, 0)</color>
+UnityEngine.Debug:Log (object)
+Monster:Start () (at Assets/Scripts/Monster.cs:63)
+
+Monster registered: MonsterPrefab(Clone), Total: 6
+UnityEngine.Debug:Log (object)
+TurnManager:RegisterMonster (Monster) (at Assets/Scripts/TurnManager.cs:46)
+Monster:Start () (at Assets/Scripts/Monster.cs:60)
+
+<color=yellow>Monster initialized at (8, 2)</color>
+UnityEngine.Debug:Log (object)
+Monster:Start () (at Assets/Scripts/Monster.cs:63)
+
+Monster registered: MonsterPrefab(Clone), Total: 7
+UnityEngine.Debug:Log (object)
+TurnManager:RegisterMonster (Monster) (at Assets/Scripts/TurnManager.cs:46)
+Monster:Start () (at Assets/Scripts/Monster.cs:60)
+
+<color=yellow>Monster initialized at (7, 5)</color>
+UnityEngine.Debug:Log (object)
+Monster:Start () (at Assets/Scripts/Monster.cs:63)
+
+Monster registered: MonsterPrefab(Clone), Total: 8
+UnityEngine.Debug:Log (object)
+TurnManager:RegisterMonster (Monster) (at Assets/Scripts/TurnManager.cs:46)
+Monster:Start () (at Assets/Scripts/Monster.cs:60)
+
+<color=yellow>Monster initialized at (6, 4)</color>
+UnityEngine.Debug:Log (object)
+Monster:Start () (at Assets/Scripts/Monster.cs:63)
+
+<color=cyan>===== CharacterAnimationController Start on playerPrefab(Clone) =====</color>
+UnityEngine.Debug:Log (object)
+CharacterAnimationController:Start () (at Assets/Scripts/CharacterAnimationController.cs:22)
+
+<color=green>WalkingAnimation FOUND on playerPrefab(Clone)</color>
+UnityEngine.Debug:Log (object)
+CharacterAnimationController:Start () (at Assets/Scripts/CharacterAnimationController.cs:26)
+
+<color=cyan>Goal Collider set to Trigger mode</color>
+UnityEngine.Debug:Log (object)
+StairsGenerator:SetupGoalCollider () (at Assets/Scripts/StairsGenerator.cs:61)
+StairsGenerator:Start () (at Assets/Scripts/StairsGenerator.cs:38)
+
+<color=green>階段を生成しました（全Collider削除、Goal=Trigger）</color>
+UnityEngine.Debug:Log (object)
+StairsGenerator:GenerateStairs () (at Assets/Scripts/StairsGenerator.cs:176)
+StairsGenerator:Start () (at Assets/Scripts/StairsGenerator.cs:40)
+
+<color=magenta>暗闇エフェクトを追加</color>
+UnityEngine.Debug:Log (object)
+StairsGenerator:CreateDarknessEffect () (at Assets/Scripts/StairsGenerator.cs:206)
+StairsGenerator:Start () (at Assets/Scripts/StairsGenerator.cs:41)
+
+<color=yellow>ゴールライトを追加</color>
+UnityEngine.Debug:Log (object)
+StairsGenerator:CreateGoalLight () (at Assets/Scripts/StairsGenerator.cs:248)
+StairsGenerator:Start () (at Assets/Scripts/StairsGenerator.cs:42)
+
+MonsterOutline: Start が呼ばれました
+UnityEngine.Debug:Log (object)
+MonsterOutline:Start () (at Assets/Scripts/MonsterOutline.cs:20)
+
+MonsterOutline: 2個のRendererを検出
+UnityEngine.Debug:Log (object)
+MonsterOutline:SetupMaterials () (at Assets/Scripts/MonsterOutline.cs:29)
+MonsterOutline:Start () (at Assets/Scripts/MonsterOutline.cs:21)
+
+MonsterOutline: マテリアル準備完了 - MonsterPrefab(Clone)
+UnityEngine.Debug:Log (object)
+MonsterOutline:SetupMaterials () (at Assets/Scripts/MonsterOutline.cs:56)
+MonsterOutline:Start () (at Assets/Scripts/MonsterOutline.cs:21)
+
+MonsterOutline: マテリアル準備完了 - ShadowBeast
+UnityEngine.Debug:Log (object)
+MonsterOutline:SetupMaterials () (at Assets/Scripts/MonsterOutline.cs:56)
+MonsterOutline:Start () (at Assets/Scripts/MonsterOutline.cs:21)
+
+MonsterOutline: 合計2個のマテリアルを設定
+UnityEngine.Debug:Log (object)
+MonsterOutline:SetupMaterials () (at Assets/Scripts/MonsterOutline.cs:60)
+MonsterOutline:Start () (at Assets/Scripts/MonsterOutline.cs:21)
+
+<color=cyan>===== CharacterAnimationController Start on MonsterPrefab(Clone) =====</color>
+UnityEngine.Debug:Log (object)
+CharacterAnimationController:Start () (at Assets/Scripts/CharacterAnimationController.cs:22)
+
+<color=green>WalkingAnimation FOUND on MonsterPrefab(Clone)</color>
+UnityEngine.Debug:Log (object)
+CharacterAnimationController:Start () (at Assets/Scripts/CharacterAnimationController.cs:26)
+
+<color=green>NumberVisibilityController: プレイヤーとMazeGeneratorを発見！</color>
+UnityEngine.Debug:Log (object)
+NumberVisibilityController:Update () (at Assets/Scripts/NumberVisibilityController.cs:36)
+
+<color=green>NumberVisibilityController初期化完了: 12x12のテキストを管理</color>
+UnityEngine.Debug:Log (object)
+NumberVisibilityController:Initialize () (at Assets/Scripts/NumberVisibilityController.cs:66)
+NumberVisibilityController:Update () (at Assets/Scripts/NumberVisibilityController.cs:37)
+
+<color=green>FogOfWar: プレイヤーを発見！- playerPrefab(Clone)</color>
+UnityEngine.Debug:Log (object)
+FogOfWar:Update () (at Assets/Scripts/FogOfWar.cs:52)
+
+<color=green>FogOfWar: たいまつプロパティを初期化しました</color>
+UnityEngine.Debug:Log (object)
+FogOfWar:CreateFogPlane () (at Assets/Scripts/FogOfWar.cs:214)
+FogOfWar:Initialize () (at Assets/Scripts/FogOfWar.cs:153)
+FogOfWar:Update () (at Assets/Scripts/FogOfWar.cs:53)
+
+<color=green>FogOfWar: 円形霧シェーダー適用完了（たいまつサポート有効）</color>
+UnityEngine.Debug:Log (object)
+FogOfWar:CreateFogPlane () (at Assets/Scripts/FogOfWar.cs:227)
+FogOfWar:Initialize () (at Assets/Scripts/FogOfWar.cs:153)
+FogOfWar:Update () (at Assets/Scripts/FogOfWar.cs:53)
+
+<color=yellow>Creating feet for playerPrefab(Clone)</color>
+UnityEngine.Debug:Log (object)
+WalkingAnimation:CreateFeet () (at Assets/Scripts/WalkingAnimation.cs:32)
+
+<color=cyan>Parent size: (0.00, 0.00, 0.00)</color>
+UnityEngine.Debug:Log (object)
+WalkingAnimation:CreateFeet () (at Assets/Scripts/WalkingAnimation.cs:44)
+
+<color=cyan>Foot dimensions - Width: 0.15, Height: 0.2, Spacing: 0.2, Y: -0.3</color>
+UnityEngine.Debug:Log (object)
+WalkingAnimation:CreateFeet () (at Assets/Scripts/WalkingAnimation.cs:53)
+
+<color=green>===== Feet created for playerPrefab(Clone) =====</color>
+UnityEngine.Debug:Log (object)
+WalkingAnimation:CreateFeet () (at Assets/Scripts/WalkingAnimation.cs:84)
+
+<color=yellow>Creating feet for MonsterPrefab(Clone)</color>
+UnityEngine.Debug:Log (object)
+WalkingAnimation:CreateFeet () (at Assets/Scripts/WalkingAnimation.cs:32)
+
+<color=green>===== Feet created for MonsterPrefab(Clone) =====</color>
+UnityEngine.Debug:Log (object)
+WalkingAnimation:CreateFeet () (at Assets/Scripts/WalkingAnimation.cs:84)
+
+<color=green>Fade complete: alpha=0</color>
+UnityEngine.Debug:Log (object)
+SceneTransitionEffect/<FadeCoroutine>d__10:MoveNext () (at Assets/Scripts/SceneTransitionEffect.cs:106)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr)
+
+<color=yellow>===== SetupAfterPlayerSpawn() 開始 =====</color>
+UnityEngine.Debug:Log (object)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:289)
+
+<color=cyan>===== カメラとUIの確認と修正 =====</color>
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:123)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:292)
+
+Canvas総数: 6
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:127)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:292)
+
+  Canvas検出: MinimapCanvas, アクティブ: True
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:139)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:292)
+
+  Canvas検出: PauseCanvas, アクティブ: True
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:139)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:292)
+
+  Canvas検出: PlayerStatusCanvas, アクティブ: True
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:139)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:292)
+
+  Canvas検出: DamageFlashCanvas, アクティブ: True
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:139)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:292)
+
+  Canvas検出: TransitionCanvas, アクティブ: True
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:139)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:292)
+
+  Canvas検出: Canvas, アクティブ: True
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:139)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:292)
+
+カメラ総数: 1
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:144)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:292)
+
+  カメラ検出: Main Camera, 有効: True, アクティブ: True
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:152)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:292)
+
+    <color=green>GameSceneカメラ: Main Camera</color>
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:160)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:292)
+
+<color=green>GameSceneカメラを有効化: Main Camera</color>
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:181)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:292)
+
+<color=cyan>===================</color>
+UnityEngine.Debug:Log (object)
+GameManager:FixCameraIssues () (at Assets/Scripts/GameManager.cs:201)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:292)
+
+<color=yellow>===== AssignPlayerToCamera() 開始 =====</color>
+UnityEngine.Debug:Log (object)
+GameManager:AssignPlayerToCamera () (at Assets/Scripts/GameManager.cs:206)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:295)
+
+<color=green>プレイヤー発見: playerPrefab(Clone) at (6.00, 0.50, 9.00)</color>
+UnityEngine.Debug:Log (object)
+GameManager:AssignPlayerToCamera () (at Assets/Scripts/GameManager.cs:211)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:295)
+
+<color=cyan>CameraFollow数: 1</color>
+UnityEngine.Debug:Log (object)
+GameManager:AssignPlayerToCamera () (at Assets/Scripts/GameManager.cs:214)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:295)
+
+<color=cyan>CameraFollow検出: Main Camera, player設定済み: True</color>
+UnityEngine.Debug:Log (object)
+GameManager:AssignPlayerToCamera () (at Assets/Scripts/GameManager.cs:218)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:295)
+
+<color=green>===== プレイヤー生成後のセットアップ完了 =====</color>
+UnityEngine.Debug:Log (object)
+GameManager:SetupAfterPlayerSpawn () (at Assets/Scripts/GameManager.cs:297)
+
+<color=cyan>===== RefreshInventoryDisplay() 開始 =====</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:632)
+InventoryUIManager:ToggleInventory () (at Assets/Scripts/InventoryUIManager.cs:127)
+InventoryUIManager:Update () (at Assets/Scripts/InventoryUIManager.cs:83)
+
+<color=magenta>===== GetAllItems() 開始 =====</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:286)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:ToggleInventory () (at Assets/Scripts/InventoryUIManager.cs:127)
+InventoryUIManager:Update () (at Assets/Scripts/InventoryUIManager.cs:83)
+
+<color=magenta>consumableItems count: 1</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:287)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:ToggleInventory () (at Assets/Scripts/InventoryUIManager.cs:127)
+InventoryUIManager:Update () (at Assets/Scripts/InventoryUIManager.cs:83)
+
+<color=magenta>stackableItems count: 0</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:288)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:ToggleInventory () (at Assets/Scripts/InventoryUIManager.cs:127)
+InventoryUIManager:Update () (at Assets/Scripts/InventoryUIManager.cs:83)
+
+<color=yellow>Consumable: Fruit, Count: 1</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:293)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:ToggleInventory () (at Assets/Scripts/InventoryUIManager.cs:127)
+InventoryUIManager:Update () (at Assets/Scripts/InventoryUIManager.cs:83)
+
+<color=green>追加: Apple (count: 1)</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:301)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:ToggleInventory () (at Assets/Scripts/InventoryUIManager.cs:127)
+InventoryUIManager:Update () (at Assets/Scripts/InventoryUIManager.cs:83)
+
+<color=cyan>GetAllItems: 1個のアイテムを返します</color>
+UnityEngine.Debug:Log (object)
+PlayerInventory:GetAllItems () (at Assets/Scripts/PlayerInventory.cs:329)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:649)
+InventoryUIManager:ToggleInventory () (at Assets/Scripts/InventoryUIManager.cs:127)
+InventoryUIManager:Update () (at Assets/Scripts/InventoryUIManager.cs:83)
+
+<color=cyan>PlayerInventoryから取得したアイテム数: 1</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:650)
+InventoryUIManager:ToggleInventory () (at Assets/Scripts/InventoryUIManager.cs:127)
+InventoryUIManager:Update () (at Assets/Scripts/InventoryUIManager.cs:83)
+
+<color=yellow>アイテム処理: Apple, isConsumable: True</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:657)
+InventoryUIManager:ToggleInventory () (at Assets/Scripts/InventoryUIManager.cs:127)
+InventoryUIManager:Update () (at Assets/Scripts/InventoryUIManager.cs:83)
+
+<color=green>Hotbar[0]に配置: Apple x1</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:666)
+InventoryUIManager:ToggleInventory () (at Assets/Scripts/InventoryUIManager.cs:127)
+InventoryUIManager:Update () (at Assets/Scripts/InventoryUIManager.cs:83)
+
+<color=green>===== Inventory display refreshed =====</color>
+UnityEngine.Debug:Log (object)
+InventoryUIManager:RefreshInventoryDisplay () (at Assets/Scripts/InventoryUIManager.cs:693)
+InventoryUIManager:ToggleInventory () (at Assets/Scripts/InventoryUIManager.cs:127)
+InventoryUIManager:Update () (at Assets/Scripts/InventoryUIManager.cs:83)
+

@@ -1,0 +1,20 @@
+{
+    "asset": "4eeb9e1797c11ea47814a11a6bc307f4",
+    "fileName": "019b62e3-a1ad-72c1-b4bc-f7664f46d39a.png",
+    "prompt": "A sprite for a shopkeeper character in a roguelike game, who sells items to the player.",
+    "negativePrompt": "",
+    "model": "5b5b2af1-6ea4-4266-b087-cc9f3bf4f450",
+    "modelName": "Flux.1 Dev",
+    "customSeed": -1,
+    "w3CTraceId": "14a518778f56ffdd4d6e80e9df000ddd",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "Dig",
+    "maps": [
+        {
+            "name": "PlayerControls",
+            "id": "5f4a12c4-05a7-4cfe-a3ee-2d584244a0d8",
+            "actions": [
+                {
+                    "name": "Dig",
+                    "type": "Button",
+                    "id": "ccf37c11-9a3b-45e6-94a5-d58e0fb36e6e",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "f12f1520-735f-47b2-8f8e-c16cc0eaf976",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Dig",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

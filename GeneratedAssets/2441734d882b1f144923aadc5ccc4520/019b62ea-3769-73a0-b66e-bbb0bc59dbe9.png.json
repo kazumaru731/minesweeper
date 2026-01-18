@@ -1,0 +1,20 @@
+{
+    "asset": "2441734d882b1f144923aadc5ccc4520",
+    "fileName": "019b62ea-3769-73a0-b66e-bbb0bc59dbe9.png",
+    "prompt": "A texture for destructible blocks in a game combining Minesweeper, maze, and roguelike elements.",
+    "negativePrompt": "",
+    "model": "5b5b2af1-6ea4-4266-b087-cc9f3bf4f450",
+    "modelName": "Flux.1 Dev",
+    "customSeed": -1,
+    "w3CTraceId": "804bea180240b30427435e2555d9f1c6",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}

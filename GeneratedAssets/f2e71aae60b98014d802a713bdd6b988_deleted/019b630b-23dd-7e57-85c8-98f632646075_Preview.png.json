@@ -1,0 +1,11 @@
+{
+    "asset": "f2e71aae60b98014d802a713bdd6b988",
+    "fileName": "019b630b-23dd-7e57-85c8-98f632646075_Preview.png",
+    "prompt": "壁の素材",
+    "negativePrompt": "",
+    "model": "44ec3749-963a-44b1-aa54-dc19f6ed8ab2",
+    "modelName": "Unity Texture2D",
+    "customSeed": 1652178982,
+    "w3CTraceId": "925a8552a412f0c16e13adc01cc8464a",
+    "refinementMode": "Generation"
+}

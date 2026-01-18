@@ -1,0 +1,20 @@
+{
+    "asset": "b27855b267cca8743861da247df10e1d",
+    "fileName": "019b8f1f-e474-7719-b138-766e84f1fa76.png",
+    "prompt": "シンプルな人型キャラクターを作成してください",
+    "negativePrompt": "",
+    "model": "5b5b2af1-6ea4-4266-b087-cc9f3bf4f450",
+    "modelName": "Flux.1 Dev",
+    "customSeed": -1,
+    "w3CTraceId": "9351f57634fe9f2e449329909e1849f9",
+    "refinementMode": "Generation",
+    "pixelateTargetSize": 0,
+    "pixelateKeepImageSize": false,
+    "pixelatePixelBlockSize": 0,
+    "pixelateMode": 0,
+    "pixelateOutlineThickness": 0,
+    "doodles": {
+        "m_Items": []
+    },
+    "upscaleFactor": 0
+}
